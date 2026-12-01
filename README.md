@@ -1,4 +1,4 @@
-# 📊 Superstore Data Analytics Project
+# 📊 Superstore Business Analytics Project
 
 An end-to-end Data Analytics project analyzing the **Superstore Dataset** using **Excel**, **SQL**, and **Python**.
 

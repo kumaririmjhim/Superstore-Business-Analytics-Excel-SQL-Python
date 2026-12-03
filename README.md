@@ -23,9 +23,7 @@ Here is the interactive Excel Dashboard showcasing Key Performance Indicators (K
 power bi
 
 
-
-
-- ## Power BI Interactive Dashboard
+## Power BI Interactive Dashboard
 Built an interactive Power BI dashboard on the cleaned Superstore dataset covering overall KPIs, category & regional performance, YoY sales trend (2014–2017), loss-making sub-categories, and interactive region filtering.
 
 ![Superstore Power BI Dashboard](dashboard.png)

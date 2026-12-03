@@ -30,4 +30,6 @@ Built an interactive Power BI dashboard on the cleaned Superstore dataset coveri
 
 * **Power BI File:** * **Power BI File:** [Download Power BI Dashboard](./superstore_dashboard.pbix%20power%20bi%20formate.pbix)
 * **Key Visuals:** Total Sales, Total Profit, and Profit Margin % KPI cards; Sales vs. Profit by Category; YoY Sales Trend; Bottom Sub-Categories by Profit; Sales & Profit by Region; and a Region slicer.
+* ![Power BI Project](./powerbi%20project.png)
+![Total Analysis](./total%20analysis.png)
 

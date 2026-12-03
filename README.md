@@ -34,5 +34,6 @@ Built an interactive Power BI dashboard on the cleaned Superstore dataset coveri
 ![Total Analysis](./total%20analysis.png)
 ![Power BI Dashboard View 2](./powerbi%20project.png)
   ![Dashboard Screenshot](./ss.png)
+  ![PBI Project Screenshot](./pbi%20project%20ss.png)
 
   
